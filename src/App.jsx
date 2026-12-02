@@ -11,6 +11,8 @@ import { Subscribe } from './Subscribe';
 import { MenuList } from './MenuList';
 import { Count } from './Count';
 import { BatchCount } from './BatchCount';
+import { UserProfile } from './UserProfile';
+import { TodoList } from './TodoList';
 
 function App() {
 
@@ -48,7 +50,9 @@ function App() {
       <Subscribe /> */}
       {/* <MenuList /> */}
       {/* <Count /> */}
-      <BatchCount />
+      {/* <BatchCount /> */}
+      {/* <UserProfile /> */}
+      <TodoList />
 
     </>
   )
