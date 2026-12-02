@@ -10,6 +10,7 @@ import { ContactUs } from './ContactUs';
 import { Subscribe } from './Subscribe';
 import { MenuList } from './MenuList';
 import { Count } from './Count';
+import { BatchCount } from './BatchCount';
 
 function App() {
 
@@ -46,7 +47,8 @@ function App() {
       {/* <ContactUs/>
       <Subscribe /> */}
       {/* <MenuList /> */}
-      <Count />
+      {/* <Count /> */}
+      <BatchCount />
 
     </>
   )
