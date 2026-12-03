@@ -13,6 +13,8 @@ import { Count } from './Count';
 import { BatchCount } from './BatchCount';
 import { UserProfile } from './UserProfile';
 import { TodoList } from './TodoList';
+import { ShopingCard } from './ShopingCard';
+import { CounterWithReducer } from './CounterWithReducer';
 
 function App() {
 
@@ -52,7 +54,9 @@ function App() {
       {/* <Count /> */}
       {/* <BatchCount /> */}
       {/* <UserProfile /> */}
-      <TodoList />
+      {/* <TodoList /> */}
+      {/* <ShopingCard/> */}
+      <CounterWithReducer />
 
     </>
   )
