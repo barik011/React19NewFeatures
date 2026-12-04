@@ -41,7 +41,8 @@ export const ShopingCardWithReducer = () => {
     const products = [
         { id: 1, name: "Labtop", price: 500 },
         { id: 2, name: "Tablet", price: 400 },
-        { id: 3, name: "Mobile", price: 200 }
+        { id: 3, name: "Mobile", price: 200 },
+        
     ]
     return <div>
         <h2>Products List</h2>
